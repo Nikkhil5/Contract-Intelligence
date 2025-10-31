@@ -1,6 +1,6 @@
-# Virtual environments
+# Virtual environment
+app/venv311/
 venv/
 env/
 ENV/
 .venv/
-app/venv311/
