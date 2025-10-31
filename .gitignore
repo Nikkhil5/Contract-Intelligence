@@ -7,6 +7,8 @@ __pycache__/
 *.so
 *.egg-info/
 *.log
+# Environment variables
+.env
 
 app/venv311/
 
