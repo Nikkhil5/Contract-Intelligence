@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+streamlit
+pypdf
+requests
+aiohttp
+pandas
+beautifulsoup4

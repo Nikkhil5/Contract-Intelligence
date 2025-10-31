@@ -1,0 +1,20 @@
+REPLY ONLY WITH VALID JSON. DO NOT WRITE ANYTHING ELSE.
+NO prose, NO backticks, NO comments, NO trailing commas.
+
+You must return a single JSON object with ALL of these keys:
+{
+  "parties": [],
+  "effective_date": "",
+  "term": "",
+  "governing_law": "",
+  "payment_terms": "",
+  "termination": "",
+  "auto_renewal": "",
+  "confidentiality": "",
+  "indemnity": "",
+  "liability_cap": "",
+  "signatories": []
+}
+
+Contract:
+{contract}

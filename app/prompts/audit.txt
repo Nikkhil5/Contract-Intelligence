@@ -1,0 +1,5 @@
+REPLY ONLY WITH VALID JSON. DO NOT WRITE ANYTHING ELSE.
+Return a single JSON object: {"findings":[{"finding":"","severity":"","evidence_span":""}]}
+
+Contract:
+{contract}

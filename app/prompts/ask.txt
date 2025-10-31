@@ -1,0 +1,9 @@
+You are an expert contract analyst.
+
+Given the following contract text:
+{context}
+
+Answer this question about the contract:
+{question}
+
+Provide a concise, accurate response based only on the above context.
