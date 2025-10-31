@@ -1,6 +1,13 @@
-# Virtual environment
-app/venv311/
-venv/
-env/
-ENV/
-.venv/
+venv*/
+env*/
+*.pyc
+__pycache__/
+*.pyd
+*.dll
+*.so
+*.egg-info/
+*.log
+
+venv311
+
+
